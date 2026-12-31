@@ -50,6 +50,7 @@ Desenvolvimento **front-end e mobile** com React, React Native e TypeScript. Tam
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| **Claude Code Factory** (repositório privado) | Fábrica de software para o Claude Code: leva um pedido até uma branch pronta para PR, com especificação, implementação, testes, checagens automáticas e revisão por vários agentes. O merge é sempre humano | Python, Claude Code |
 | [src-map](https://github.com/marlon-santana/src-map) | Extensão do VS Code que mapeia a árvore de componentes de projetos React e aponta a rota atual e os erros em tempo real | JavaScript, Babel, WebSocket |
 | [rachei-app](https://github.com/marlon-santana/rachei-app) | Divide a conta por item consumido, rateia a taxa de serviço e gera Pix por pessoa, 100% offline | React Native, Expo, TypeScript |
 | [astro-chat](https://github.com/marlon-santana/astro-chat) | Backend de chat de ajuda com ingestão de documentos, embeddings e busca | Node.js, Express, SQLite |
